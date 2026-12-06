@@ -1,4 +1,4 @@
-# Hi, I'm Mateusz 👋
+# Hi, I'm Mateusz
 
 Software engineer from Lublin, Poland, working mainly with **Java, Spring Boot and Angular**.
 
