@@ -1,12 +1,6 @@
 # Hi, I'm Mateusz
 
-**Software engineer** · Lublin, Poland
-
-<p>
-  <img src="https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Spring_Boot-161b22?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Angular-161b22?style=for-the-badge&logo=angular&logoColor=DD0031" alt="Angular">
-</p>
+**Software engineer** · Lublin, Poland · Java, Spring Boot, Angular
 
 ### Featured project
 
